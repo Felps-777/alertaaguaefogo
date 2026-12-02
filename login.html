@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - AlertaÁgua e Fogo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pagina="login">
+
+    <header>
+        <div class="header-container">
+            <div>
+                <h1>AlertaÁgua <span>e</span> Fogo</h1>
+                <p>Água e fogo sob vigilância da comunidade</p>
+            </div>
+            
+        </div>
+    </header>
+
+    <main>
+        <section class="card card-misto">
+            <div class="abas">
+                <button type="button" class="aba ativa" data-aba="login">Entrar</button>
+                <button type="button" class="aba" data-aba="cadastro">Criar conta</button>
+            </div>
+
+            <div id="painel-login">
+                <div class="text-center">
+                    <h2>🔐 Acesse sua Conta</h2>
+                    <p class="subtitle">Entre para ver o painel, denunciar queimadas e ajustar sua localização.</p>
+                </div>
+
+                <form id="form-login" class="form-group">
+                    <label for="login-email">E-mail</label>
+                    <input type="email" id="login-email" name="email" placeholder="seu.email@exemplo.com" required>
+
+                    <label for="login-password">Senha</label>
+                    <input type="password" id="login-password" name="senha" placeholder="********" required>
+
+                    <p id="msg-login" class="mensagem erro" hidden></p>
+
+                    <button type="submit" class="btn btn-primary full-width">Entrar no sistema</button>
+                </form>
+            </div>
+
+            <div id="painel-cadastro" hidden>
+                <div class="text-center">
+                    <h2>📝 Crie sua Conta</h2>
+                    <p class="subtitle">É rápido. Depois você escolhe o seu bairro.</p>
+                </div>
+
+                <form id="form-cadastro" class="form-group">
+                    <label for="cadastro-nome">Nome</label>
+                    <input type="text" id="cadastro-nome" name="nome" placeholder="Seu nome completo" required>
+
+                    <label for="cadastro-email">E-mail</label>
+                    <input type="email" id="cadastro-email" name="email" placeholder="seu.email@exemplo.com" required>
+
+                    <label for="cadastro-senha">Senha (mínimo 6 caracteres)</label>
+                    <input type="password" id="cadastro-senha" name="senha" placeholder="********" minlength="6" required>
+
+                    <label for="cadastro-confirmar">Confirmar senha</label>
+                    <input type="password" id="cadastro-confirmar" name="confirmar" placeholder="********" required>
+
+                    <p id="msg-cadastro" class="mensagem erro" hidden></p>
+
+                    <button type="submit" class="btn btn-danger full-width">Criar conta e entrar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

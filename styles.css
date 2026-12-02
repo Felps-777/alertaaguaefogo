@@ -1,0 +1,645 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #f0f7ff 0%, #f8fafc 55%, #fff1f1 100%) fixed;
+    color: #1e293b;
+    padding-bottom: 80px;
+    line-height: 1.5;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(90deg, #1d4ed8 0%, #3a86ff 45%, #ef4444 100%);
+    color: #ffffff;
+    padding: 16px 20px;
+    box-shadow: 0 2px 6px rgba(58, 134, 255, 0.25);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+header h1 span {
+    color: #fecaca;
+}
+
+header p {
+    font-size: 0.75rem;
+    color: #ffffff;
+}
+
+.badge-location {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: background 0.2s;
+}
+
+.badge-location:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Container Principal */
+main {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Barra de Localização */
+.location-bar {
+    background-color: #ffffff;
+    padding: 12px 16px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    border: 1px solid #dbeafe;
+}
+
+.location-bar a {
+    color: #3a86ff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Cartões */
+.card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.dark-card {
+    background: linear-gradient(135deg, #1e3a8a 0%, #7f1d1d 100%);
+    color: #ffffff;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dark-card small {
+    color: #94a3b8;
+    font-size: 0.75rem;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-header h2 {
+    font-size: 1.1rem;
+    color: #0f172a;
+}
+
+.subtitle {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Tags e Pílulas */
+.tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.tag.blue {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.tag.red {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.pill {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+.pill.success {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.pill.warning {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.pill.danger {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+/* Status da Água */
+.status-box {
+    padding: 16px;
+    border-radius: 12px;
+    color: #ffffff;
+}
+
+.status-box.normal {
+    background: linear-gradient(135deg, #3a86ff, #60a5fa);
+}
+
+.status-badge {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.25);
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.status-box h3 {
+    font-size: 1.25rem;
+    margin-bottom: 4px;
+}
+
+.status-box p {
+    font-size: 0.85rem;
+    color: #f0f9ff;
+}
+
+/* Caixas de Alerta (Vermelho Claro) */
+.alert-box.warning {
+    background-color: #fff5f5;
+    border: 1px solid #feb2b2;
+    border-radius: 12px;
+    padding: 14px;
+    color: #9b2c2c;
+}
+
+.alert-box h4 {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+    color: #c53030;
+}
+
+.alert-box p {
+    font-size: 0.85rem;
+}
+
+.alert-box .tip {
+    margin-top: 8px;
+    background-color: #fed7d7;
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+/* Calendário Semanal */
+.calendar-section h4 {
+    font-size: 0.85rem;
+    color: #475569;
+    margin-bottom: 10px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+}
+
+.day {
+    border-radius: 10px;
+    padding: 8px 4px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 0.75rem;
+    border: 1px solid transparent;
+}
+
+.day.normal {
+    background-color: #eff6ff;
+    border-color: #bfdbfe;
+    color: #1e40af;
+}
+
+.day.cut {
+    background-color: #fff5f5;
+    border-color: #fc8181;
+    color: #c53030;
+}
+
+.day.warning {
+    background-color: #fefce8;
+    border-color: #fde047;
+    color: #854d0e;
+}
+
+/* Métricas de Queimadas */
+.metrics-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.metric-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.metric-card span:first-child {
+    font-size: 0.8rem;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.metric-card strong {
+    font-size: 1.5rem;
+    color: #0f172a;
+}
+
+.metric-card strong.text-red {
+    color: #e53e3e;
+}
+
+.metric-card small {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: #64748b;
+}
+
+/* Mapa Simulado */
+.map-placeholder p {
+    font-size: 0.85rem;
+    color: #475569;
+    margin-bottom: 8px;
+}
+
+.map-box {
+    background-color: #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.85rem;
+    border: 1px dashed #94a3b8;
+}
+
+/* Formulários */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    background-color: #f8fafc;
+    outline: none;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #3a86ff;
+    background-color: #ffffff;
+}
+
+.divider {
+    text-align: center;
+    position: relative;
+    margin: 6px 0;
+}
+
+.divider span {
+    background-color: #ffffff;
+    padding: 0 10px;
+    font-size: 0.75rem;
+    color: #94a3b8;
+    text-transform: uppercase;
+}
+
+/* Botões de Seleção de Incidente (Radio Cards) */
+.radio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.radio-card {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    background-color: #fff5f5;
+    border: 1px solid #fed7d7;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    color: #742a2a;
+}
+
+.radio-card input[type="radio"] {
+    accent-color: #ff6b6b;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #f8fafc;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.checkbox-row input[type="checkbox"] {
+    accent-color: #3a86ff;
+    width: 16px;
+    height: 16px;
+}
+
+/* Botões */
+.btn {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    padding: 14px 18px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border: none;
+    transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn:active {
+    transform: scale(0.99);
+}
+
+.full-width {
+    width: 100%;
+}
+
+.btn-primary {
+    background-color: #3a86ff;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #2563eb;
+}
+
+.btn-outline {
+    background-color: #eff6ff;
+    color: #3a86ff;
+    border: 2px dashed #93c5fd;
+}
+
+.btn-outline:hover {
+    background-color: #dbeafe;
+}
+
+.btn-danger {
+    background-color: #ff6b6b;
+    color: #ffffff;
+}
+
+.btn-danger:hover {
+    background-color: #fa5252;
+}
+
+/* Navegação Inferior */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #ffffff;
+    border-top: 1px solid #dbeafe;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.04);
+    z-index: 100;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 12px;
+    transition: color 0.2s, background-color 0.2s;
+}
+
+.nav-item:hover {
+    color: #3a86ff;
+}
+
+.nav-item.active {
+    color: #3a86ff;
+    background-color: #eff6ff;
+}
+
+.nav-item.active-red {
+    color: #e53e3e;
+    background-color: #fff5f5;
+}
+
+/* ===== AlertaÁgua e Fogo: azul = água, vermelho = fogo ===== */
+[hidden] {
+    display: none !important;
+}
+
+/* Páginas protegidas ficam ocultas até o login ser confirmado */
+body[data-pagina="protegida"]:not(.autenticado) {
+    display: none;
+}
+
+/* Cartões: faixa azul para água, vermelha para fogo */
+.card-agua {
+    border-top: 4px solid #3a86ff;
+}
+
+.card-fogo {
+    border-top: 4px solid #ef4444;
+}
+
+.card-misto {
+    background: linear-gradient(90deg, #3a86ff, #ef4444) top / 100% 4px no-repeat, #ffffff;
+}
+
+.card-fogo .card-header h2 {
+    color: #991b1b;
+}
+
+.card-agua .card-header h2 {
+    color: #1e3a8a;
+}
+
+/* Cabeçalho */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.badge-sair {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background-color: rgba(127, 29, 29, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.badge-sair:hover {
+    background-color: rgba(127, 29, 29, 0.7);
+}
+
+/* Abas de login / cadastro */
+.abas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    background-color: #f1f5f9;
+    padding: 4px;
+    border-radius: 12px;
+}
+
+.aba {
+    border: none;
+    background: transparent;
+    padding: 10px;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.aba[data-aba="login"].ativa {
+    background-color: #3a86ff;
+    color: #ffffff;
+}
+
+.aba[data-aba="cadastro"].ativa {
+    background-color: #ff6b6b;
+    color: #ffffff;
+}
+
+#painel-login,
+#painel-cadastro {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Mensagens de erro */
+.mensagem.erro {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Opções de denúncia: vermelho = fogo, azul = água */
+.radio-card.agua {
+    background-color: #eff6ff;
+    border-color: #bfdbfe;
+    color: #1e3a8a;
+}
+
+.radio-card.agua input[type="radio"] {
+    accent-color: #3a86ff;
+}
+
+.radio-card:has(input:checked) {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.25);
+    font-weight: 700;
+}
+
+.radio-card.agua:has(input:checked) {
+    border-color: #3a86ff;
+    box-shadow: 0 0 0 2px rgba(58, 134, 255, 0.25);
+}
+
+#campos-fogo,
+#campos-agua {
+    display: flex;
+}

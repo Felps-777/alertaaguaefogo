@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Denúncia - AlertaÁgua e Fogo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pagina="protegida">
+
+    <header>
+        <div class="header-container">
+            <div>
+                <h1>AlertaÁgua <span>e</span> Fogo</h1>
+                <p>Água e fogo sob vigilância da comunidade</p>
+            </div>
+            <div class="header-actions">
+                <a href="loc.html" class="badge-location" data-local-badge>📍 Bairro Bosque</a>
+                <a href="#" class="badge-sair" data-sair>Sair</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="card card-fogo" id="card-denuncia">
+            <div class="card-header">
+                <div>
+                    <h2>📢 Nova Denúncia</h2>
+                    <p class="subtitle">Avise a comunidade sobre fogo ou sobre a situação da água no seu bairro.</p>
+                </div>
+            </div>
+
+            <form id="form-denuncia" class="form-group">
+                <label>O que você quer denunciar? *</label>
+                <div class="radio-grid">
+                    <label class="radio-card">
+                        <input type="radio" name="categoria" value="fogo" checked>
+                        <span>🔥 Fogo / Queimada</span>
+                    </label>
+                    <label class="radio-card agua">
+                        <input type="radio" name="categoria" value="agua">
+                        <span>💧 Água</span>
+                    </label>
+                </div>
+
+                <div id="campos-fogo" class="form-group">
+                    <label>Tipo de Incidente *</label>
+                    <div class="radio-grid">
+                        <label class="radio-card">
+                            <input type="radio" name="tipo_incidente" value="Terreno Baldio" required>
+                            <span>🏠 Terreno Baldio</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="tipo_incidente" value="Lixo / Entulho">
+                            <span>🗑️ Lixo / Entulho</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="tipo_incidente" value="Mata / Floresta">
+                            <span>🌳 Mata / Floresta</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="tipo_incidente" value="Outro">
+                            <span>➕ Outro</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div id="campos-agua" class="form-group" hidden>
+                    <label>Como está a água agora? *</label>
+                    <div class="radio-grid">
+                        <label class="radio-card agua">
+                            <input type="radio" name="situacao_agua" value="Sem água" required disabled>
+                            <span>🚱 Sem água</span>
+                        </label>
+                        <label class="radio-card agua">
+                            <input type="radio" name="situacao_agua" value="Água caindo normal" disabled>
+                            <span>💧 Água caindo</span>
+                        </label>
+                        <label class="radio-card agua">
+                            <input type="radio" name="situacao_agua" value="Pouca pressão" disabled>
+                            <span>🔽 Pouca pressão</span>
+                        </label>
+                        <label class="radio-card agua">
+                            <input type="radio" name="situacao_agua" value="Vazamento" disabled>
+                            <span>🔧 Vazamento</span>
+                        </label>
+                    </div>
+                </div>
+
+                <label for="report-location-input" id="rotulo-local">Localização do Foco *</label>
+                <input type="text" id="report-location-input" name="local_foco" placeholder="Endereço ou ponto de referência" required>
+
+                <label for="file-photo">Foto da Ocorrência (Opcional)</label>
+                <input type="file" id="file-photo" name="foto" accept="image/*">
+
+                <label for="report-obs">Observações ou Detalhes</label>
+                <textarea id="report-obs" name="observacoes" rows="3" placeholder="Ex: Fumaça densa muito perto das casas, começou há 20 minutos..."></textarea>
+
+                <div class="checkbox-row">
+                    <input type="checkbox" id="toggle-anonymous" name="anonima" checked>
+                    <label for="toggle-anonymous">Denúncia Anônima (Seus dados não serão divulgados)</label>
+                </div>
+
+                <button type="submit" id="btn-enviar" class="btn btn-danger full-width">
+                    📤 Enviar Denúncia de Fogo
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="loc.html" class="nav-item">📍 Local</a>
+        <a href="painel_principal.html" class="nav-item">📊 Painel</a>
+        <a href="formulariodenuncia.html" class="nav-item active-red">📢 Denunciar</a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

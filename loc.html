@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Localização - AlertaÁgua e Fogo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pagina="protegida">
+
+    <header>
+        <div class="header-container">
+            <div>
+                <h1>AlertaÁgua <span>e</span> Fogo</h1>
+                <p>Água e fogo sob vigilância da comunidade</p>
+            </div>
+            <div class="header-actions">
+                <a href="loc.html" class="badge-location" data-local-badge>📍 Bairro Bosque</a>
+                <a href="#" class="badge-sair" data-sair>Sair</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="card card-agua">
+            <div class="text-center">
+                <h2>📍 Sua Localização</h2>
+                <p class="subtitle">Configure seu bairro para receber avisos precisos de falta d'água e queimadas próximas.</p>
+            </div>
+
+            <form id="form-gps" class="form-group">
+                <button type="submit" class="btn btn-outline full-width">
+                    🎯 Usar localização atual (GPS)
+                </button>
+            </form>
+
+            <div class="divider"><span>ou selecione manualmente</span></div>
+
+            <form id="form-local" class="form-group">
+                <label for="select-city">Cidade e Estado</label>
+                <select id="select-city" name="cidade">
+                    <option value="Rio Branco, AC">Rio Branco, Acre</option>
+                    <option value="Cruzeiro do Sul, AC">Cruzeiro do Sul, Acre</option>
+                    <option value="Sena Madureira, AC">Sena Madureira, Acre</option>
+                    <option value="Porto Velho, RO">Porto Velho, Rondônia</option>
+                    <option value="Manaus, AM">Manaus, Amazonas</option>
+                </select>
+
+                <label for="select-neighborhood">Bairro *</label>
+                <select id="select-neighborhood" name="bairro">
+                    <option value="Bosque">Bairro Bosque</option>
+                    <option value="Centro">Centro</option>
+                    <option value="Estação Experimental">Estação Experimental</option>
+                    <option value="Iracema">Iracema</option>
+                    <option value="Vila Acre">Vila Acre</option>
+                    <option value="Capoeira">Capoeira</option>
+                </select>
+
+                <label for="input-street">Endereço / Rua (Opcional)</label>
+                <input type="text" id="input-street" name="rua" placeholder="Ex: Rua Quintino Bocaiúva, 120">
+
+                <button type="submit" class="btn btn-primary full-width">
+                    Salvar e Ir para o Painel ➔
+                </button>
+            </form>
+        </section>
+
+        <section class="card dark-card">
+            <div>
+                <small>Localização Monitorada</small>
+                <p><strong data-local-completo>Rio Branco - Bairro Bosque</strong></p>
+            </div>
+            <span class="pill success">Ativo</span>
+        </section>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="loc.html" class="nav-item active">📍 Local</a>
+        <a href="painel_principal.html" class="nav-item">📊 Painel</a>
+        <a href="formulariodenuncia.html" class="nav-item">🔥 Denunciar</a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

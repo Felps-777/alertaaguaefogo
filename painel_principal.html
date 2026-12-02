@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Principal - AlertaÁgua e Fogo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pagina="protegida">
+
+    <header>
+        <div class="header-container">
+            <div>
+                <h1>AlertaÁgua <span>e</span> Fogo</h1>
+                <p>Água e fogo sob vigilância da comunidade</p>
+            </div>
+            <div class="header-actions">
+                <a href="loc.html" class="badge-location" data-local-badge>📍 Bairro Bosque</a>
+                <a href="#" class="badge-sair" data-sair>Sair</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="location-bar">
+            <span>Exibindo dados para: <strong data-local-nome>Bairro Bosque</strong></span>
+            <a href="loc.html">Alterar</a>
+        </div>
+
+        <!-- ABASTECIMENTO DE ÁGUA -->
+        <section class="card card-agua">
+            <div class="card-header">
+                <h2>💧 Abastecimento de Água</h2>
+                <span class="tag blue">SAGEA / SANEACRE</span>
+            </div>
+
+            <div class="status-box normal">
+                <span class="status-badge">HOJE: Normal</span>
+                <h3>Água Disponível</h3>
+                <p>O fornecimento está regular no Bairro Bosque hoje.</p>
+            </div>
+
+            <div class="alert-box warning">
+                <h4>⚠️ Próxima Interrupção Programada</h4>
+                <p>Manutenção no reservatório regional em <strong>Quinta-feira</strong>.</p>
+                <p class="tip">💡 Dica: Armazene água na caixa d'água até quarta-feira à noite!</p>
+            </div>
+
+            <div class="calendar-section">
+                <h4>Calendário Semanal de Água</h4>
+                <div class="calendar-grid">
+                    <div class="day normal"><strong>Dom</strong><span>18/10</span><small>Normal</small></div>
+                    <div class="day normal"><strong>Seg</strong><span>19/10</span><small>Normal</small></div>
+                    <div class="day normal"><strong>Ter</strong><span>20/10</span><small>Normal</small></div>
+                    <div class="day normal"><strong>Qua</strong><span>21/10</span><small>Normal</small></div>
+                    <div class="day cut"><strong>Qui</strong><span>22/10</span><small>Corte</small></div>
+                    <div class="day normal"><strong>Sex</strong><span>23/10</span><small>Normal</small></div>
+                    <div class="day warning"><strong>Sáb</strong><span>24/10</span><small>Reduzida</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ALERTAS DE QUEIMADAS -->
+        <section class="card card-fogo">
+            <div class="card-header">
+                <h2>🔥 Queimadas & Qualidade do Ar</h2>
+                <span class="tag red">INPE / Bombeiros</span>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <span>Qualidade do Ar</span>
+                    <strong>68 <small>AQI</small></strong>
+                    <span class="pill warning">Moderada (Fumaça)</span>
+                </div>
+                <div class="metric-card">
+                    <span>Focos (raio 5km)</span>
+                    <strong class="text-red">2 <small>focos</small></strong>
+                    <span class="pill danger">Alerta Amarelo</span>
+                </div>
+            </div>
+
+            <div class="map-placeholder">
+                <p><strong>Mapa de Focos Recentes</strong> (Atualizado há 15m)</p>
+                <div class="map-box">
+                    <span>📍 Você (Bairro Bosque)</span>
+                    <span>🔥 Foco 1: Próximo ao igarapé</span>
+                    <span>🔥 Foco 2: Queimada de lixo urbano</span>
+                </div>
+            </div>
+
+            <a href="formulariodenuncia.html" class="btn btn-danger full-width">
+                📢 Viu fumaça ou queimada? Denuncie rápido
+            </a>
+        </section>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="loc.html" class="nav-item">📍 Local</a>
+        <a href="painel_principal.html" class="nav-item active">📊 Painel</a>
+        <a href="formulariodenuncia.html" class="nav-item">🔥 Denunciar</a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
