@@ -164,9 +164,14 @@
     if (formLocal) {
         formLocal.addEventListener('submit', function (e) {
             e.preventDefault();
+            var bairro = document.getElementById('input-neighborhood').value.trim();
+            if (!bairro) {
+                alert('Digite o nome do seu bairro.');
+                return;
+            }
             salvar(CHAVES.local, {
                 cidade: textoSelecionado('select-city'),
-                bairro: textoSelecionado('select-neighborhood')
+                bairro: bairro
             });
             window.location.href = 'painel_principal.html';
         });
